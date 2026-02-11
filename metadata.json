@@ -1,0 +1,5 @@
+{
+  "name": "TrustLens - AI Review Integrity Suite",
+  "description": "An enterprise-grade dashboard for detecting review fraud, astroturfing, and sentiment manipulation using Gemini 3's advanced linguistic reasoning.",
+  "requestFramePermissions": []
+}
